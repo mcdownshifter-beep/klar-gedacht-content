@@ -1,18 +1,1410 @@
-
 {
   "schema_version": 1,
   "channel": "klar-gedacht-daily",
   "timezone": "Europe/Vienna",
+  "export_version": 1,
+  "generated_at": "2026-11-30T03:36:02+00:00",
+  "content_sha256": "3701d4ecdd9ed84e6d567e56c5790bfd1d0c558f71c782d5e84ed852544a21e3",
   "posts": [
     {
-      "id": "app-20261031",
-      "date": "2026-10-31",
+      "id": "kgd-KG-0103",
+      "date": "2026-12-01",
       "type": "klartext",
-      "title": "Manchmal ist weniger genau das Richtige.",
-      "description": "Nicht jeder Gedanke verlangt sofort nach einer Antwort.",
+      "title": "Du regst dich abends über Kleinigkeiten auf, weil der Tag schwer war.",
+      "description": "Der eigentliche Ärger war schon vorbei.",
       "status": "READY",
-      "source": "test"
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0204",
+      "date": "2026-12-02",
+      "type": "klartext",
+      "title": "Ich erwarte, dass er meine Stille nach der Arbeit als Bitte liest.",
+      "description": "Dabei habe ich nie gesagt, dass ich Ruhe brauche.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0075",
+      "date": "2026-12-03",
+      "type": "klartext",
+      "title": "Man verbringt die ersten Urlaubstage mit Nichtstun und die letzten mit Packen.",
+      "description": "Dazwischen bleibt oft weniger Zeit, als man geplant hat.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0056",
+      "date": "2026-12-04",
+      "type": "klartext",
+      "title": "Ich bin bei Meinungsverschiedenheiten oft erst zu Hause ehrlich.",
+      "description": "Im Gespräch nicke ich dann, obwohl ich nicht einverstanden bin.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0164",
+      "date": "2026-12-05",
+      "type": "klartext",
+      "title": "Du merkst beim Wiederaufnehmen eines Hobbys, dass die Hände schneller wissen.",
+      "description": "Der Kopf braucht eine Weile, um wieder mitzumachen.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0004",
+      "date": "2026-12-06",
+      "type": "klartext",
+      "title": "Aufgeschobene Entscheidungen fühlen sich leichter an, als sie sind.",
+      "description": "Die Unsicherheit bleibt, bis man sich festlegt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0068",
+      "date": "2026-12-07",
+      "type": "klartext",
+      "title": "Ich weiß, was ich will, und sage es doch nicht.",
+      "description": "Vielleicht erwarte ich, dass es jemand bemerkt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0116",
+      "date": "2026-12-08",
+      "type": "klartext",
+      "title": "Seit die Eltern älter werden, dauert der Abschied an der Tür länger.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0129",
+      "date": "2026-12-09",
+      "type": "klartext",
+      "title": "Ich freue mich schon beim Zähneputzen auf das Frühstück danach.",
+      "description": "Obwohl ich selten Hunger habe.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0106",
+      "date": "2026-12-10",
+      "type": "klartext",
+      "title": "Man leiht Geld und traut sich nicht, nach dem Geld zu fragen.",
+      "description": "Man wartet, bis der andere sich erinnert.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0096",
+      "date": "2026-12-11",
+      "type": "klartext",
+      "title": "Ich habe ein Ziel erreicht und gemerkt, dass ich ein anderes hatte.",
+      "description": "Unterwegs habe ich das Ziel still angepasst.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0167",
+      "date": "2026-12-12",
+      "type": "klartext",
+      "title": "Man sagt ja zu einer Einladung, weil Absagen eine Begründung verlangt.",
+      "description": "Das Ja spart im Moment und kostet später am Abend.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0065",
+      "date": "2026-12-13",
+      "type": "klartext",
+      "title": "Du lässt eine kurze Begegnung schärfer ausfallen, weil du schon müde bist.",
+      "description": "Später merkst du, dass der andere nichts damit zu tun hatte.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0122",
+      "date": "2026-12-14",
+      "type": "klartext",
+      "title": "Ich koche noch für drei, obwohl nur zwei am Tisch sitzen.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0089",
+      "date": "2026-12-15",
+      "type": "klartext",
+      "title": "Man sucht den Lichtschalter in der neuen Wohnung noch am alten Platz.",
+      "description": "Man merkt es erst, wenn die Hand ins Leere greift.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0268",
+      "date": "2026-12-16",
+      "type": "klartext",
+      "title": "Ich sage eine Einladung ab und fürchte kurz, unhöflich zu sein.",
+      "description": "Niemand hat mich unhöflich genannt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0108",
+      "date": "2026-12-17",
+      "type": "klartext",
+      "title": "Du merkst, dass ein Gespräch zu Ende ist, sobald du Recht behalten willst.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0123",
+      "date": "2026-12-18",
+      "type": "klartext",
+      "title": "Ich scrolle durch hundert Filme und schaue am Ende keinen.",
+      "description": "Die Suche nach dem Richtigen hat mich so erschöpft, dass ich einfach nichts wähle.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0079",
+      "date": "2026-12-19",
+      "type": "klartext",
+      "title": "Man wirkt im Gespräch ruhiger, als man sich innerlich fühlt.",
+      "description": "Erst später merkt man, wie viel Energie das gekostet hat.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0031",
+      "date": "2026-12-20",
+      "type": "klartext",
+      "title": "Bei Familienfeiern spüre ich, wie schnell ich in die alte Rolle zurückfalle.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0143",
+      "date": "2026-12-21",
+      "type": "klartext",
+      "title": "Man wacht auf und das Handy ist schon in der Hand.",
+      "description": "Die Nachrichten sind schon gelesen, bevor man aufgestanden ist.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0109",
+      "date": "2026-12-22",
+      "type": "klartext",
+      "title": "Du erlaubst dir eine Pause erst, wenn die Liste erledigt ist.",
+      "description": "Und oft ist sie dann noch nicht fertig.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0029",
+      "date": "2026-12-23",
+      "type": "klartext",
+      "title": "Ich habe aufgehört, Ratschläge zu geben, wenn mich niemand danach gefragt hat.",
+      "description": "Das hat mir mehr Ruhe gebracht als jede Lösung, die ich je angeboten habe.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0134",
+      "date": "2026-12-24",
+      "type": "klartext",
+      "title": "Man verteidigt oft eine Meinung, die man selbst nicht mehr hat.",
+      "description": "Erst beim Aussprechen merkt man, dass sie nicht mehr passt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0305",
+      "date": "2026-12-25",
+      "type": "klartext",
+      "title": "Du wirst bei Familienfeiern mit einem Spitznamen aus der Kindheit angesprochen.",
+      "description": "Und antwortest, als wäre nichts gewesen.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0153",
+      "date": "2026-12-26",
+      "type": "klartext",
+      "title": "Ich habe auf eine Nachricht gewartet und keine andere Wohnung besichtigt.",
+      "description": "Erst als die Antwort ausblieb, merkte ich, dass ich gar nicht entschieden hatte.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0306",
+      "date": "2026-12-27",
+      "type": "klartext",
+      "title": "Man ärgert sich, wenn der gewohnte Platz belegt ist.",
+      "description": "Dabei gehört der Platz niemandem.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0197",
+      "date": "2026-12-28",
+      "type": "klartext",
+      "title": "Du hörst von einer Beförderung und fragst dich, warum nicht du.",
+      "description": "Du lächelst, gratulierst und fährst später allein nach Hause.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0313",
+      "date": "2026-12-29",
+      "type": "klartext",
+      "title": "Ich grüße die Nachbarn seit Jahren und weiß nicht, wie sie heißen.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0035",
+      "date": "2026-12-30",
+      "type": "klartext",
+      "title": "Man sitzt allein im Café, und das ist kein Notfall.",
+      "description": "Manche Menschen glauben, man wartet auf jemanden.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0299",
+      "date": "2026-12-31",
+      "type": "klartext",
+      "title": "Ich habe jemanden gesehen, der einen Fremden nach dem Weg fragte.",
+      "description": "Ich merkte, dass ich oft lieber allein suche, statt zu fragen.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0137",
+      "date": "2027-01-01",
+      "type": "klartext",
+      "title": "Man drückt den Wecker weg und liegt dann wach im Bett.",
+      "description": "Die fünf Minuten fühlen sich länger an als die ganze Nacht.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0054",
+      "date": "2027-01-02",
+      "type": "klartext",
+      "title": "Die kleinen Entscheidungen des Alltags verändern mehr als die großen.",
+      "description": "Man trifft sie nebenbei und bemerkt ihre Wirkung erst später.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0283",
+      "date": "2027-01-03",
+      "type": "klartext",
+      "title": "Du merkst, dass du jemanden nicht mehr vermisst.",
+      "description": "Der Gedanke kommt, aber das Gefühl dazu nicht.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0074",
+      "date": "2027-01-04",
+      "type": "klartext",
+      "title": "Ich kenne die Kaffeepause meines Kollegen genauer als den Alltag meines Freundes.",
+      "description": "Gemeinsame Zeit sagt wenig über Nähe.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0062",
+      "date": "2027-01-05",
+      "type": "klartext",
+      "title": "Man entschuldigt sich für Dinge, die man nicht verursacht hat.",
+      "description": "Oft nur, um die Stimmung nicht zu belasten.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0051",
+      "date": "2027-01-06",
+      "type": "klartext",
+      "title": "Ich werde oft zu schnell ungeduldig, wenn sich nichts sofort ändert.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0165",
+      "date": "2027-01-07",
+      "type": "klartext",
+      "title": "Du sagst etwas und erkennst den Satz aus deinem Elternhaus.",
+      "description": "Du dachtest früher, dass dir das nie passieren würde.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0085",
+      "date": "2027-01-08",
+      "type": "klartext",
+      "title": "Ich hebe das Handy auf und weiß nicht mehr, warum.",
+      "description": "Fünf Minuten später halte ich es wieder in der Hand.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0094",
+      "date": "2027-01-09",
+      "type": "klartext",
+      "title": "Man wartet oft auf eine Nachricht, die man selbst nicht schreibt.",
+      "description": "Beide warten manchmal auf denselben ersten Schritt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0159",
+      "date": "2027-01-10",
+      "type": "klartext",
+      "title": "Man bestellt oft das Bekannte, nur um die Entscheidung zu beenden.",
+      "description": "Dabei war die Wahl selbst oft gar nicht so wichtig.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0093",
+      "date": "2027-01-11",
+      "type": "klartext",
+      "title": "Ich bin von einer Meinung abgekommen, ohne es jemandem zu sagen.",
+      "description": "Ich merke es erst, wenn jemand sie noch teilt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0118",
+      "date": "2027-01-12",
+      "type": "klartext",
+      "title": "Man löst das schlechte Gewissen nach einem Nein nicht mit einem Ja.",
+      "description": "Es bleibt noch eine Weile, sagt aber nicht, dass das Nein falsch war.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0058",
+      "date": "2027-01-13",
+      "type": "klartext",
+      "title": "Manche Gewohnheiten halten einen fest, ohne dass man es merkt.",
+      "description": "Erst das Auslassen zeigt, was davon wirklich nützlich war.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0157",
+      "date": "2027-01-14",
+      "type": "klartext",
+      "title": "Ich schreibe eine Einkaufsliste und lasse sie auf dem Küchentisch liegen.",
+      "description": "Im Supermarkt fällt mir trotzdem meistens das Wichtigste wieder ein.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0186",
+      "date": "2027-01-15",
+      "type": "klartext",
+      "title": "Man merkt erst später, wem man nie gedankt hat.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0184",
+      "date": "2027-01-16",
+      "type": "klartext",
+      "title": "Man kann alle Gründe aufzählen und trotzdem nicht Ja sagen.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0286",
+      "date": "2027-01-17",
+      "type": "klartext",
+      "title": "Du merkst an einer Begrüßung, dass deine Reaktion gestern zu hart war.",
+      "description": "Der andere ist freundlicher als nötig.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0218",
+      "date": "2027-01-18",
+      "type": "klartext",
+      "title": "Beim Wiedersehen merkt man, dass man die Stimme des anderen vergessen hat.",
+      "description": "Aber das Lachen erkennt man sofort.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0169",
+      "date": "2027-01-19",
+      "type": "klartext",
+      "title": "Man öffnet den Post erst, wenn der Stapel zu hoch wird.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0202",
+      "date": "2027-01-20",
+      "type": "klartext",
+      "title": "Ich bin gegangen, bevor jemand fragen konnte, ob es mir gut geht.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0022",
+      "date": "2027-01-21",
+      "type": "klartext",
+      "title": "Ein altes Hobby wieder aufzunehmen zeigt, wie sehr man sich verändert hat.",
+      "description": "Was einst Routine war, wird zur bewussten Entscheidung.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0099",
+      "date": "2027-01-22",
+      "type": "klartext",
+      "title": "Man sagt „müde“, weil sich „Unlust“ nicht so gut anhört.",
+      "description": "Und man glaubt es selbst, bis man etwas wirklich will.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0250",
+      "date": "2027-01-23",
+      "type": "klartext",
+      "title": "Ich habe eine Liste mit Gründen gemacht und nur die gezählt, die mir passten.",
+      "description": "Die anderen hatte ich schon vorher aus dem Kopf gestrichen.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0284",
+      "date": "2027-01-24",
+      "type": "klartext",
+      "title": "Man merkt nach dem Auflegen, dass man gelacht hat.",
+      "description": "Ohne dass etwas Lustiges passiert wäre.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0125",
+      "date": "2027-01-25",
+      "type": "klartext",
+      "title": "Man liest eine Nachricht und antwortet erst Tage später.",
+      "description": "Die Antwort wäre kurz, aber der Moment fehlt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0112",
+      "date": "2027-01-26",
+      "type": "klartext",
+      "title": "Ich habe mehr gearbeitet als vereinbart, und danach wurde genau das erwartet.",
+      "description": "Die zusätzliche Stunde wurde schnell zur Regel.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0102",
+      "date": "2027-01-27",
+      "type": "klartext",
+      "title": "Du bist stolz, weil ein kleiner Schritt heute leichter fiel als gestern.",
+      "description": "Noch nicht groß, aber spürbar.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0036",
+      "date": "2027-01-28",
+      "type": "klartext",
+      "title": "Man sagt sich, man hätte sowieso keine Zeit gehabt.",
+      "description": "Die Ausrede klingt vernünftig, solange niemand nachfragt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0088",
+      "date": "2027-01-29",
+      "type": "klartext",
+      "title": "Beim Wiedersehen erzählt man zuerst das, was leicht klingt.",
+      "description": "Die eigentlichen Fragen kommen meist erst am Ende.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0207",
+      "date": "2027-01-30",
+      "type": "klartext",
+      "title": "Bei Freunden reparierst du kleine Defekte, bei dir wackelt die Tür.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0105",
+      "date": "2027-01-31",
+      "type": "klartext",
+      "title": "Man nimmt ein Ja zurück, weil das eigene Nein inzwischen lauter geworden ist.",
+      "description": "Das Ja war gemeint, nur nicht mehr zu diesem Zeitpunkt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0040",
+      "date": "2027-02-01",
+      "type": "klartext",
+      "title": "Du wirst ungeduldig, wenn jemand zögert, obwohl du selbst oft zögerst.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0133",
+      "date": "2027-02-02",
+      "type": "klartext",
+      "title": "Man lässt eine Bemerkung eines Fremden zu lange wirken.",
+      "description": "Die Person ist oft schon vergessen, die Bemerkung nicht.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0144",
+      "date": "2027-02-03",
+      "type": "klartext",
+      "title": "Ich merke, dass ich beim Lernen von etwas Neuem vor dem Anfängersein zurückschrecke.",
+      "description": "Die Ungeschicklichkeit selbst ist mir egal. Es ist das Gefühl, wieder bei null anzufangen, das mich bremst.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0146",
+      "date": "2027-02-04",
+      "type": "klartext",
+      "title": "Der Geburtstag ist der einzige Tag, an dem man noch voneinander hört.",
+      "description": "Man schreibt eine Nachricht, und danach ist wieder ein Jahr Ruhe.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0281",
+      "date": "2027-02-05",
+      "type": "klartext",
+      "title": "Ich freue mich aufs Abwaschen, weil danach die Küche ruhig ist.",
+      "description": "Währenddessen denke ich an nichts.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0161",
+      "date": "2027-02-06",
+      "type": "klartext",
+      "title": "Du merkst, dass du unrecht hast, und sagst trotzdem nichts.",
+      "description": "Das Zugeben kommt erst, wenn der Moment vorbei ist.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0189",
+      "date": "2027-02-07",
+      "type": "klartext",
+      "title": "Man legt ein Projekt beiseite, obwohl die Mappe dafür schon fertig ist.",
+      "description": "Die Arbeit darin war umfangreich, aber der Plan passte nicht mehr.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0174",
+      "date": "2027-02-08",
+      "type": "klartext",
+      "title": "Man merkt zu spät, dass aus einem Gefallen eine Erwartung geworden ist.",
+      "description": "Dann ist das Nein schwieriger als das erste Mal.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0170",
+      "date": "2027-02-09",
+      "type": "klartext",
+      "title": "Ich habe mich lange nicht getraut, laut zu lesen.",
+      "description": "Als ich es tat, war meine Stimme zittrig, aber ich kam bis zum Ende.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0319",
+      "date": "2027-02-10",
+      "type": "klartext",
+      "title": "Du merkst, dass eine Freundschaft leiser ist, weil ihr nichts mehr nachfragt.",
+      "description": "Die Treffen bleiben freundlich, aber die Fragen bleiben aus.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0227",
+      "date": "2027-02-11",
+      "type": "klartext",
+      "title": "Du erzählst von deinem Tag, als wäre er leichter gewesen.",
+      "description": "Erst beim Nachdenken merkst du, wie viel du weggelassen hast.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0057",
+      "date": "2027-02-12",
+      "type": "klartext",
+      "title": "Man setzt sich jeden Tag auf den wackeligen Stuhl.",
+      "description": "Irgendwann merkt man nicht mehr, dass er wackelt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0162",
+      "date": "2027-02-13",
+      "type": "klartext",
+      "title": "Ich sage „Entschuldigung“ und füge gleich meine Gründe hinzu.",
+      "description": "Erst später merke ich, dass ich nur erklärt habe, warum es so kam.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0251",
+      "date": "2027-02-14",
+      "type": "klartext",
+      "title": "Man fragt nicht weiter, wenn jemand das Thema wechselt.",
+      "description": "Ein Themenwechsel kann eine Grenze sein.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0232",
+      "date": "2027-02-15",
+      "type": "klartext",
+      "title": "Ich habe gemerkt, dass jemand die Worte versteht, aber nicht das Gefühl.",
+      "description": "Dabei wollte ich eigentlich nur zeigen, wie es sich angefühlt hat.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0309",
+      "date": "2027-02-16",
+      "type": "klartext",
+      "title": "Man wartet auf ein Zeichen, weil man die Verantwortung abgeben will.",
+      "description": "Und solange keines kommt, bleibt alles wie es ist.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0260",
+      "date": "2027-02-17",
+      "type": "klartext",
+      "title": "Man sitzt am Sonntagvormittag herum und sucht nach etwas, das man tun könnte.",
+      "description": "Die Ruhe selbst fühlt sich wie eine Aufgabe an, die man noch erledigen muss.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0095",
+      "date": "2027-02-18",
+      "type": "klartext",
+      "title": "Der beste Abend der Woche ist oft der ohne Plan.",
+      "description": "Man verabredet sich nicht und landet trotzdem beim besten Gespräch.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0060",
+      "date": "2027-02-19",
+      "type": "klartext",
+      "title": "Du könntest die Kiste allein tragen und lässt jemanden mithelfen.",
+      "description": "Beide wissen, dass es auch allein gegangen wäre.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0155",
+      "date": "2027-02-20",
+      "type": "klartext",
+      "title": "Ich bekomme ein Lob und füge gleich ein Aber hinzu.",
+      "description": "Als wäre das Lob ohne Einschränkung nicht zu ertragen.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0078",
+      "date": "2027-02-21",
+      "type": "klartext",
+      "title": "Man braucht keinen Grund, um zu Hause zu bleiben.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0259",
+      "date": "2027-02-22",
+      "type": "klartext",
+      "title": "Beim Lesen alter Notizen merkst du, dass deine Fragen sich verändert haben.",
+      "description": "Die Antworten von früher passen nicht mehr, weil du heute etwas anderes wissen willst.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0195",
+      "date": "2027-02-23",
+      "type": "klartext",
+      "title": "Eine kleine Zusage nach der anderen macht den Kalender irgendwann voll.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0101",
+      "date": "2027-02-24",
+      "type": "klartext",
+      "title": "Man sitzt im Wartezimmer und liest die gleiche Zeitschrift zum dritten Mal.",
+      "description": "Die eigentliche Erledigung dauert meist nur wenige Minuten.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0104",
+      "date": "2027-02-25",
+      "type": "klartext",
+      "title": "Man spricht über Abwesende freier, weil sie nicht widersprechen können.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0046",
+      "date": "2027-02-26",
+      "type": "klartext",
+      "title": "Ich schaue auf ein altes Foto und erinnere mich zuerst an mein damaliges Aussehen.",
+      "description": "Was an dem Tag passiert ist, fällt mir erst später ein.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0289",
+      "date": "2027-02-27",
+      "type": "klartext",
+      "title": "Du sagst ab und hast erst Angst, als niemand widerspricht.",
+      "description": "Das schlechte Gewissen misst dann oft die eigene Freundlichkeit an einem Maßstab, den niemand gefordert hat.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0033",
+      "date": "2027-02-28",
+      "type": "klartext",
+      "title": "Man neigt dazu, einen Rückschlag als Rückschritt zu lesen.",
+      "description": "Die Fortschritte davor verschwinden dadurch nicht.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0119",
+      "date": "2027-03-01",
+      "type": "klartext",
+      "title": "Man schreibt eine Woche lang Tagebuch und lässt es dann wieder liegen.",
+      "description": "Das Heft wartet halb voll auf dem Nachttisch.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0178",
+      "date": "2027-03-02",
+      "type": "klartext",
+      "title": "Man erkennt Nachbarn am Schritt im Stiegenhaus.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0201",
+      "date": "2027-03-03",
+      "type": "klartext",
+      "title": "Ich habe eine Reise gebucht und trotzdem weiter nach anderen Flügen gesucht.",
+      "description": "Die Buchung war fest, aber die Sorge, etwas Besseres zu verpassen, blieb.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0052",
+      "date": "2027-03-04",
+      "type": "klartext",
+      "title": "Du fühlst dich kleiner, sobald du von einem alten Bekannten hörst.",
+      "description": "Vorher warst du mit deinem Tag zufrieden.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0243",
+      "date": "2027-03-05",
+      "type": "klartext",
+      "title": "Ich höre am Telefon dieselben Geschichten wie beim letzten Anruf.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0214",
+      "date": "2027-03-06",
+      "type": "klartext",
+      "title": "Man schläft beim Fernsehen ein und wacht mitten im nächsten Film auf.",
+      "description": "Der Fernseher läuft weiter, obwohl niemand mehr zusieht.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0049",
+      "date": "2027-03-07",
+      "type": "klartext",
+      "title": "Man erwartet von sich selbst oft mehr Erreichbarkeit, als andere verlangen.",
+      "description": "Andere merken meistens nicht, wie schnell man geantwortet hat.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0194",
+      "date": "2027-03-08",
+      "type": "klartext",
+      "title": "Man sucht oft weiter nach Wissen, weil Anfangen sich komplizierter anfühlt.",
+      "description": "Manche sehen erst am leeren Dokument, dass sie lange genug vorbereitet waren.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0073",
+      "date": "2027-03-09",
+      "type": "klartext",
+      "title": "Du merkst erst Tage später, dass eine Kritik dich noch beschäftigt.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0314",
+      "date": "2027-03-10",
+      "type": "klartext",
+      "title": "Man bereut seine Bestellung erst, wenn die anderen ihre bekommen.",
+      "description": "Die Unsicherheit kommt erst mit dem Vergleich.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0100",
+      "date": "2027-03-11",
+      "type": "klartext",
+      "title": "Ich erinnere mich an bestimmte Komplimente noch nach Jahren.",
+      "description": "Es liegt an der Art, wie es gesagt wurde.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0081",
+      "date": "2027-03-12",
+      "type": "klartext",
+      "title": "Montagmorgens trinkt man den Kaffee, bevor man ihn schmeckt.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0087",
+      "date": "2027-03-13",
+      "type": "klartext",
+      "title": "Du merkst beim Erzählen, dass eine Möglichkeit schon vorbei ist.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0274",
+      "date": "2027-03-14",
+      "type": "klartext",
+      "title": "Du leihst Geld und merkst beim Überweisen, dass du es nicht wolltest.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0220",
+      "date": "2027-03-15",
+      "type": "klartext",
+      "title": "Man merkt beim Üben, dass die Bewegung nicht mehr flüssig wird.",
+      "description": "Dann ist eine Pause sinnvoller als ein weiterer Versuch.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0083",
+      "date": "2027-03-16",
+      "type": "klartext",
+      "title": "Man schreibt Punkte auf und hofft, dass die Antwort kommt.",
+      "description": "Am Ende steht man vor derselben Frage wie zu Beginn.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0156",
+      "date": "2027-03-17",
+      "type": "klartext",
+      "title": "Man streitet über die Tasse und wundert sich hinterher über die Wut.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0135",
+      "date": "2027-03-18",
+      "type": "klartext",
+      "title": "Ich suche nach einem Fehler, nur weil ich mich schuldig fühle.",
+      "description": "Oft finde ich einen, der nicht wirklich der Grund war.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0044",
+      "date": "2027-03-19",
+      "type": "klartext",
+      "title": "Je näher der Termin rückt, desto lieber hätte man eine Ausrede.",
+      "description": "Selten ist der Termin selbst das Problem, meistens der Weg.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0071",
+      "date": "2027-03-20",
+      "type": "klartext",
+      "title": "Man teilt nicht alles, nur weil jemand in der Familie fragt.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0266",
+      "date": "2027-03-21",
+      "type": "klartext",
+      "title": "Ich bin zu einer Feier gegangen, die ich seit Monaten vermieden hatte.",
+      "description": "Die erste halbe Stunde war unangenehm.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0249",
+      "date": "2027-03-22",
+      "type": "klartext",
+      "title": "Man merkt, dass das Kind nicht mehr fragt, ob man mitkommt.",
+      "description": "Und man wartet, bis es von selbst fragt.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0141",
+      "date": "2027-03-23",
+      "type": "klartext",
+      "title": "Du merkst an einer Kleinigkeit, dass du anders reagierst als früher.",
+      "description": "Die alte Reaktion kommt nicht mehr von selbst.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0023",
+      "date": "2027-03-24",
+      "type": "klartext",
+      "title": "Ich habe Ja gesagt, weil ein Nein Fragen nach sich gezogen hätte.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0193",
+      "date": "2027-03-25",
+      "type": "klartext",
+      "title": "Man prüft den Kalender und hofft, dass etwas dazwischenkommt.",
+      "description": "Obwohl man ihn selbst eingetragen hat.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0098",
+      "date": "2027-03-26",
+      "type": "klartext",
+      "title": "Man sagt ab und spürt, wie viel leichter der Abend wird.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0006",
+      "date": "2027-03-27",
+      "type": "klartext",
+      "title": "Die meisten Erfahrungen lehren erst, wenn eine ähnliche Situation wiederkommt.",
+      "description": "Dann zeigt sich, ob man wirklich etwas mitgenommen hat.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0131",
+      "date": "2027-03-28",
+      "type": "klartext",
+      "title": "Man merkt Nähe daran, dass man nichts erklären muss.",
+      "description": "Auch ein kurzer Satz reicht dann aus.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0212",
+      "date": "2027-03-29",
+      "type": "klartext",
+      "title": "Ich merke, dass ich meine Laune an jemandem auslasse, und höre nicht auf.",
+      "description": "Obwohl ich sehe, dass es dem anderen nicht guttut.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0262",
+      "date": "2027-03-30",
+      "type": "klartext",
+      "title": "An einem Tag ohne Termine räumt man auf und vergisst den Spaziergang.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0132",
+      "date": "2027-03-31",
+      "type": "klartext",
+      "title": "Man merkt oft erst beim Ändern, dass man etwas längst entschieden hat.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0136",
+      "date": "2027-04-01",
+      "type": "klartext",
+      "title": "Auf „Wie geht’s?“ sagt man „Gut“ und wartet, ob der andere nachfragt.",
+      "description": "Dann merkt man, ob die Frage ernst gemeint war.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0008",
+      "date": "2027-04-02",
+      "type": "klartext",
+      "title": "Du führst ein Gespräch im Kopf weiter, obwohl es vorbei ist.",
+      "description": "Und jedes Mal kommst du zu keinem Schluss.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0168",
+      "date": "2027-04-03",
+      "type": "klartext",
+      "title": "Ich antworte auf Arbeitsnachrichten am Abend, obwohl morgen auch reicht.",
+      "description": "Am nächsten Morgen weiß ich nicht mehr, warum es so eilig war.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0082",
+      "date": "2027-04-04",
+      "type": "klartext",
+      "title": "Man merkt oft erst später, welche Erwartungen unnötig waren.",
+      "description": "Dann wirkt das Leben leichter, ohne kleiner zu werden.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0038",
+      "date": "2027-04-05",
+      "type": "klartext",
+      "title": "Ich bestelle immer dasselbe Gericht und tue so, als überlege ich noch.",
+      "description": "Das Blättern in der Karte ist nur eine Geste.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0015",
+      "date": "2027-04-06",
+      "type": "klartext",
+      "title": "Der Streit um den Abwasch ist oft ein Streit um Anerkennung.",
+      "description": "Man spricht über den Abwasch, weil das eigentliche Problem schwerer auszusprechen ist.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0115",
+      "date": "2027-04-07",
+      "type": "klartext",
+      "title": "Ich sitze still und merke, dass ich das nicht lange aushalte.",
+      "description": "Erst nach ein paar Minuten merke ich, wie sehr ich die Ruhe vermeide.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0028",
+      "date": "2027-04-08",
+      "type": "klartext",
+      "title": "Man sucht nach einer Entscheidung oft nach Gründen, die sie rechtfertigen.",
+      "description": "Was wie Klarheit wirkt, ist dann meist nur Beruhigung.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0280",
+      "date": "2027-04-09",
+      "type": "klartext",
+      "title": "Man arbeitet länger, weil jemand dankt, und nennt es später Hilfe.",
+      "description": "Niemand hat gefragt, ob man noch Zeit hat.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0027",
+      "date": "2027-04-10",
+      "type": "klartext",
+      "title": "Ich habe manches vermieden, weil ich nicht wusste, wie ich anfangen sollte.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0113",
+      "date": "2027-04-11",
+      "type": "klartext",
+      "title": "Man setzt sich morgens hin und weiß nicht, womit man beginnt.",
+      "description": "Erst nach dem Mittagessen findet man einen Rhythmus.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0080",
+      "date": "2027-04-12",
+      "type": "klartext",
+      "title": "Man organisiert das Treffen um jemanden herum, der regelmäßig zu spät kommt.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0002",
+      "date": "2027-04-13",
+      "type": "klartext",
+      "title": "Sich zu entschuldigen fühlt sich erst unangenehm an und danach leichter.",
+      "description": "Das Unangenehme dauert kurz, das Schweigen darüber oft länger.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
+    },
+    {
+      "id": "kgd-KG-0034",
+      "date": "2027-04-14",
+      "type": "klartext",
+      "title": "Man fragt andere oft, obwohl man die Antwort schon hat.",
+      "description": "So muss man die Verantwortung nicht allein tragen.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Entscheidungen"
+    },
+    {
+      "id": "kgd-KG-0084",
+      "date": "2027-04-15",
+      "type": "klartext",
+      "title": "Ich merke oft zu spät, dass jemand leise zurückgewichen ist.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Grenzen"
+    },
+    {
+      "id": "kgd-KG-0018",
+      "date": "2027-04-16",
+      "type": "klartext",
+      "title": "Manche Veränderungen fallen erst auf, wenn man zurückblickt.",
+      "description": "Im Alltag merkt man oft nicht, dass man sich Schritt für Schritt verändert hat.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Persoenliche Entwicklung"
+    },
+    {
+      "id": "kgd-KG-0021",
+      "date": "2027-04-17",
+      "type": "klartext",
+      "title": "Man räumt oft erst auf, wenn jemand das Chaos sehen könnte.",
+      "description": "Für sich selbst lässt man Dinge liegen, für Gäste räumt man sie weg.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Alltag"
+    },
+    {
+      "id": "kgd-KG-0009",
+      "date": "2027-04-18",
+      "type": "klartext",
+      "title": "Man merkt an einem Anruf, ob man sich verstellen muss.",
+      "description": "Bei manchen Nummern ist man schon vor dem ersten Wort ganz man selbst.",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Beziehungen"
+    },
+    {
+      "id": "kgd-KG-0024",
+      "date": "2027-04-19",
+      "type": "klartext",
+      "title": "Ich gebe ungern zu, dass ich mich geirrt habe.",
+      "description": "",
+      "status": "READY",
+      "source": "emilio",
+      "category": "Selbstreflexion"
     }
   ]
 }
-
